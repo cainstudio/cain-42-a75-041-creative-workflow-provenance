@@ -1,0 +1,62 @@
+{
+ "sku": "CAIN-A75-041",
+ "product": "Creative Workflow Provenance",
+ "status": "DELIVERABLE",
+ "evidence_class": "LIBRARY",
+ "parent_bundle": "agentic-75-products-2026-11-12",
+ "parent_bundle_seal": null,
+ "parent_bundle_note": "The Agentic-75 bundle predates the current OMEGA seal scheme and is not in the public seal index; the evidence here is the signed sample, not a sealed corpus bundle.",
+ "sample_verifier": {
+  "exit": 0,
+  "out": "VERDICT: VERIFIED (CAIN-A75-041, 1 record(s), verdicts ['SOUND'])\n",
+  "argv": [
+   "verify_offline.py",
+   "run.json",
+   "--pinned-key",
+   "<public_key.txt>"
+  ]
+ },
+ "files": [
+  {
+   "file": "sample/findings.json",
+   "sha256": "b108a9938a61cffbd507d152aa3b03c51667a228861d7156653d05351ed3bb18",
+   "bytes": 11264
+  },
+  {
+   "file": "sample/manifest.json",
+   "sha256": "4769092a63ebe800d3186e24e1c5b99590d4b7abfe63d0245e7d3b80c7ec0d89",
+   "bytes": 749
+  },
+  {
+   "file": "sample/report.md",
+   "sha256": "98da43b59e9bdf49d904df2a7b5a96828563119d38a9d1f69e36db3e72d1c19b",
+   "bytes": 1903
+  },
+  {
+   "file": "sample/signed-sample/manifest.json",
+   "sha256": "0ffc6e612f7847edb9d7f6216cca65a614ab67ebf7f69fad31d096e1c9fbe839",
+   "bytes": 550
+  },
+  {
+   "file": "sample/signed-sample/public_key.txt",
+   "sha256": "7d12aa6af01afbcc6c2bd73885d0add64b34b14fba23590f86fb7e945b17b9f9",
+   "bytes": 45
+  },
+  {
+   "file": "sample/signed-sample/report.md",
+   "sha256": "4318f5fe5325d91ca0199e6574ae9bb19197dc3693c53029765c169a8dd62bc5",
+   "bytes": 870
+  },
+  {
+   "file": "sample/signed-sample/run.json",
+   "sha256": "9165793a755a9ddfde19ad65c3a5db6c93f11faee0c972a902591268b21bc85a",
+   "bytes": 7472
+  },
+  {
+   "file": "sample/signed-sample/verify_offline.py",
+   "sha256": "cf4e2403e64f39ecc475d0a57b842a6914dd2d9345ffe41a303fe55f43a81d8a",
+   "bytes": 10691
+  }
+ ],
+ "verify_command": "cd sample/signed-sample && python3 -I verify_offline.py run.json --pinned-key $(cat public_key.txt)"
+}
